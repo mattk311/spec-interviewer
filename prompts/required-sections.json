@@ -1,0 +1,31 @@
+{
+  "spec.md": {
+    "sections": [
+      "Problem",
+      "Users",
+      "User stories",
+      "Acceptance criteria",
+      "Non-goals",
+      "Open questions"
+    ],
+    "sectionMustContain": {
+      "Acceptance criteria": ["Given", "When", "Then"]
+    }
+  },
+  "plan.md": {
+    "sections": [
+      "Summary",
+      "Architecture",
+      "Data model",
+      "Interfaces",
+      "Risks",
+      "Testing"
+    ]
+  },
+  "tasks.md": {
+    "sections": ["Tasks"],
+    "sectionMustContain": {
+      "Tasks": ["- ["]
+    }
+  }
+}

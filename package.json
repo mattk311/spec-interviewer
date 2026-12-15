@@ -1,0 +1,32 @@
+{
+  "name": "spec-interviewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A requirements interviewer that writes a spec, a plan, and an ordered task list.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "python3 scripts/validate_claude.py && node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "next": "16.5.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "eslint": "9.39.2",
+    "eslint-config-next": "16.5.2",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  }
+}

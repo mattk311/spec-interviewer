@@ -1,0 +1,39 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Write(specs/**)",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/validate_spec.py\"",
+            "timeout": 15,
+            "statusMessage": "Checking spec sections"
+          },
+          {
+            "type": "command",
+            "if": "Edit(specs/**)",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/validate_spec.py\"",
+            "timeout": 15,
+            "statusMessage": "Checking spec sections"
+          },
+          {
+            "type": "command",
+            "if": "Write(specs/**)",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/log_progress.py\"",
+            "timeout": 15,
+            "statusMessage": "Logging spec progress"
+          },
+          {
+            "type": "command",
+            "if": "Edit(specs/**)",
+            "command": "python3 \"${CLAUDE_PROJECT_DIR}/.claude/hooks/log_progress.py\"",
+            "timeout": 15,
+            "statusMessage": "Logging spec progress"
+          }
+        ]
+      }
+    ]
+  }
+}
