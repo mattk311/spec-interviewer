@@ -1,5 +1,7 @@
 # Spec Interviewer
 
+**Live demo:** https://spec-interviewer-mattk311-7011.vercel.app
+
 A requirements interviewer for [Matt Kennedy](https://github.com/mattk311). It asks a product owner one question at a time, then writes three files: a spec, a technical plan, and an ordered task list.
 
 The same prompts drive two surfaces. In Claude Code they are slash commands, subagents, skills, and hooks. On the web, anyone with the link can try the interview without installing Claude Code. The web app calls the Anthropic API on the server only.
